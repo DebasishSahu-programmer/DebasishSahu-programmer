@@ -1,8 +1,7 @@
-
-# 👋 Hi, I'm Debasish Sahu
+<h1 align="center">Debasish Sahu</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Software+Developer;Associate+Software+Engineer;Full+Stack+Developer;Frontend+Developer;Backend+Developer;Generative+AI+Developer;Agentic+AI+Developer" alt="Animated Developer Roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Developer;Full-Stack+Developer;Generative+AI+and+Agentic+AI+Developer" alt="Software Developer, Full-Stack Developer, Generative AI and Agentic AI Developer" />
 </p>
 
 <p align="center">
@@ -10,7 +9,7 @@
 </p>
 
 <p align="center">
-  Building modern web applications, developing scalable RESTful APIs, and exploring Generative AI and Agentic AI solutions.
+  I build modern web applications and scalable RESTful APIs, and explore Generative AI and Agentic AI solutions.
 </p>
 
 <p align="center">
@@ -21,103 +20,107 @@
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### 💻 Languages
+### Languages
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" title="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" title="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" title="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript" title="TypeScript" />
 </p>
 
-### 🎨 Frontend Development
+HTML5 · CSS3 · JavaScript · TypeScript
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+### Frontend Development
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" height="45" alt="React.js" title="React.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="45" height="45" alt="Redux Toolkit" title="Redux Toolkit" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="45" height="45" alt="Vite" title="Vite" />
 </p>
 
-### ⚙️ Backend Development
+React.js · React Router · Redux Toolkit · Tailwind CSS · Vite
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/RESTful_APIs-005571?style=for-the-badge" alt="RESTful APIs" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT Authentication" />
+### Backend Development
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js" title="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="45" height="45" alt="Express.js" title="Express.js" />
 </p>
 
-### 🗄️ Database & ODM
+Node.js · Express.js · RESTful APIs · JWT Authentication
 
-<p align="left">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MongoDB_Atlas_Vector_Search-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Atlas Vector Search" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+### Databases and ODM
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB" title="MongoDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongoose/mongoose-original.svg" width="45" height="45" alt="Mongoose" title="Mongoose" />
 </p>
 
-### 🤖 Generative AI
+MongoDB · MongoDB Atlas Vector Search · MySQL · Mongoose
 
-<p align="left">
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" alt="Large Language Models" />
-  <img src="https://img.shields.io/badge/LLM_Integration-6E40C9?style=for-the-badge" alt="LLM Integration" />
-  <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" alt="Retrieval-Augmented Generation" />
-  <img src="https://img.shields.io/badge/Embeddings-00897B?style=for-the-badge" alt="Embeddings" />
+### Generative AI
+
+<p>
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="45" height="45" alt="Google Gemini" title="Google Gemini" />
 </p>
 
-### 🧠 Agentic AI
+Large Language Models (LLMs) · LLM Integration · Retrieval-Augmented Generation (RAG) · Embeddings · OpenAI · Google Gemini
 
-<p align="left">
-  <img src="https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/Tool_Calling-005571?style=for-the-badge" alt="Tool Calling" />
-  <img src="https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge" alt="Model Context Protocol" />
+### Agentic AI
+
+<p>
+  <img src="https://cdn.simpleicons.org/langchain/1C7C6C" width="45" height="45" alt="LangChain" title="LangChain" />
+  <img src="https://cdn.simpleicons.org/langgraph/1C7C6C" width="45" height="45" alt="LangGraph" title="LangGraph" />
 </p>
 
-### ☁️ Cloud & Media Storage
+AI Agents · LangChain · LangGraph · Tool Calling · Model Context Protocol (MCP)
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+### Cloud and Media Storage
+
+<p>
+  <img src="https://cdn.simpleicons.org/cloudinary/3448C5" width="45" height="45" alt="Cloudinary" title="Cloudinary" />
 </p>
 
-### 🔧 Development Tools & AI Assistants
+Cloudinary
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+### Development Tools
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub" title="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code" title="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" height="45" alt="Postman" title="Postman" />
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude AI" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-</p>
+Git · GitHub · VS Code · Postman
+
+### AI-Assisted Development
+
+ChatGPT · Claude AI · GitHub Copilot
 
 ---
 
-## 🚀 Areas of Interest
+## Areas of Interest
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full--Stack%20Development-181717?style=flat-square" alt="Full Stack Development" />
-  <img src="https://img.shields.io/badge/Software%20Engineering-00599C?style=flat-square" alt="Software Engineering" />
-  <img src="https://img.shields.io/badge/Frontend%20Development-61DAFB?style=flat-square&logo=react&logoColor=black" alt="Frontend Development" />
-  <img src="https://img.shields.io/badge/Backend%20Development-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Backend Development" />
-  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=flat-square" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/Agentic%20AI-8A2BE2?style=flat-square" alt="Agentic AI" />
-  <img src="https://img.shields.io/badge/RAG%20Applications-FF6F00?style=flat-square" alt="RAG Applications" />
-  <img src="https://img.shields.io/badge/RESTful%20API%20Development-005571?style=flat-square" alt="RESTful API Development" />
+  <img src="https://img.shields.io/badge/Full--Stack%20Development-2F4F6F?style=flat-square" alt="Full-Stack Development" />
+  <img src="https://img.shields.io/badge/Software%20Engineering-2F4F6F?style=flat-square" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/Frontend%20Development-2F4F6F?style=flat-square" alt="Frontend Development" />
+  <img src="https://img.shields.io/badge/Backend%20Development-2F4F6F?style=flat-square" alt="Backend Development" />
+  <img src="https://img.shields.io/badge/Generative%20AI-2F4F6F?style=flat-square" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-2F4F6F?style=flat-square" alt="Agentic AI" />
+  <img src="https://img.shields.io/badge/RAG%20Applications-2F4F6F?style=flat-square" alt="RAG Applications" />
+  <img src="https://img.shields.io/badge/RESTful%20API%20Development-2F4F6F?style=flat-square" alt="RESTful API Development" />
 </p>
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/debasish-sahu-56a864367/">
@@ -126,5 +129,5 @@
 </p>
 
 <p align="center">
-  <i>Keep Learning · Keep Building · Keep Growing 🚀</i>
+  <i>Continuously learning and building.</i>
 </p>
